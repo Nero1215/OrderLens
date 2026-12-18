@@ -1,0 +1,5 @@
+order_id,order_date,category,amount
+DEMO-101,2026-11-09,Books,19.95
+DEMO-102,2026-11-09,Accessories,12.50
+DEMO-103,2026-11-10,Books,8.05
+DEMO-104,2026-11-10,Accessories,0.10
